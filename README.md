@@ -15,7 +15,7 @@ TrendBoost is a modern SEO analytics dashboard built with React and Vite. It inc
 
 ## Requirements
 
-- Node.js 22.12+
+- Node.js 24.15.0+
 - npm 10+
 
 ## Getting Started
